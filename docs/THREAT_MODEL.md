@@ -1,0 +1,9 @@
+# Threat model
+
+Assets: stakeholder rights, evidence integrity, privacy, dissent, and independent control.
+
+Threats: executive capture, fabricated evidence, model hallucination, biased metrics, conflicts of interest, privacy leakage, coercion, collusion and unauthorized execution.
+
+Current controls: fixed simulation-only output, explicit unknown evidence, hard rights/safety/privacy/non-discrimination gates, deterministic digest and reasons. No integrations or credentials.
+
+Limitations: input states are assertions, not verified facts. A digest is neither a signature nor a durable ledger. No authentication, independent reviewers, fairness certification, privacy store, persistence or legal validation is implemented. Use synthetic, non-identifying evidence only. Future work must distinguish reviewers from proposers and bind review to evidence, policy and proposal versions.
