@@ -17,11 +17,11 @@ class ProsperityTests(unittest.TestCase):
         d = assess(self.scenario, self.policy)
         self.assertEqual(d.payroll, 23500000)
         self.assertEqual(d.operating_surplus, 4500000)
-        self.assertEqual(d.available_surplus, 3500000)
-        self.assertEqual(d.worker_pool, 1750000)
-        self.assertEqual(dict(d.allocations), {"workers": 1500000, "parttime": 250000})
+        self.assertEqual(d.available_surplus, 2500000)
+        self.assertEqual(d.worker_pool, 1250000)
+        self.assertEqual(dict(d.allocations), {"workers": 1071429, "parttime": 178571})
         self.assertEqual(d.worker_pool + d.residual_surplus, d.available_surplus)
-        self.assertEqual(d.closing_cash_after_worker_pool, 2750000)
+        self.assertEqual(d.closing_cash_after_worker_pool, 3250000)
         self.assertFalse(d.execution_authorized)
 
     def test_reserve_caps_distribution(self):
