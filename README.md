@@ -20,3 +20,5 @@ python -m equitas
 See [constitution](CONSTITUTION.md), [roadmap](ROADMAP.md) and [threat model](docs/THREAT_MODEL.md). MIT license applies to the software; it does not establish legal authority or certify fairness.
 
 EQ-002 adds a synthetic nine-seat stakeholder council with revision-bound reviews, declared conflicts and preserved dissent. See [council protocol](docs/COUNCIL.md). Council results remain advisory; identities and evidence are not authenticated.
+
+EQ-003 adds fictional cohort cash budgets, configurable compensation constraints, reserve protection and deterministic worker surplus allocation. See [prosperity model](docs/PROSPERITY.md). No actual payroll, payments or employment decisions are supported.

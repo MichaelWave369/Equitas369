@@ -10,3 +10,5 @@ Limitations: input states are assertions, not verified facts. A digest is neithe
 
 
 EQ-002 rejects duplicate declared principals/affiliations, proposer-controlled declared seats and stale reviews. Missing or disputed council participation prevents progression. This is structural validation only; synthetic roster and review assertions are unauthenticated and may be fabricated. The council digest is not proof of independent consent.
+
+EQ-003 adds exact integer accounting, constraint diagnostics and revision-bound economic findings. Declared budgets, cohort composition and thresholds remain unverified and can be manipulated; passing arithmetic never establishes stakeholder fairness. Noncash compensation and omitted obligations are out of scope. Do not supply real payroll data or execute modeled allocations.
